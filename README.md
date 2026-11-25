@@ -1,4 +1,4 @@
-# # Refractory non-dilute random binary alloys: Nanowires
+# Refractory non-dilute random binary alloys: Nanowires
 
 ## Foreword
 

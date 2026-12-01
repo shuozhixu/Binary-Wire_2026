@@ -150,8 +150,9 @@ Mohammad Younes Araghi and Mahshad Fani
 [//]: # (- Two curves, one for tension and another for compression, showing how the strength varies with the concentration _x_; include in your curves the strengths of constituent pure metals, i.e., when _x_ is either 0 or 1, which can be found in the file `pure-metals.txt` in this GitHub repository. That way, each curve would consist of six points, including two for pure metals and four for binaries.)
 [//]: # (- Slides used in your in-class presentation)
 
-## Reference
+## References
 
 If you use any files from this GitHub repository, please cite
 
 - Shuozhi Xu, Abdullah Al Mamun, Sai Mu, Yanqing Su, [Uniaxial deformation of nanowires in 16 refractory multi-principal element alloys](http://dx.doi.org/10.1016/j.jallcom.2023.170556), J. Alloys Compd. 959 (2023) 170556
+- Ali Dashti, Mohammad Younes Araghi, Tasbirul Zihan, Joshua Hall, Ethan Lane, Aaron Sheffer, Mark MacNeill, Marco Borsatto, Mahshad Fani, Cesar Ruiz, Shuozhi Xu, [Heteroskedastic multivariate Gaussian process regression for surrogate modeling of stress-strain curves](https://doi.org/10.1016/j.isci.2026.118340), iScience 29 (2026) 118340
